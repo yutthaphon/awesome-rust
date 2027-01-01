@@ -268,6 +268,7 @@ You can also [search this list's GitHub repositories](https://browseawesome.com/
 * [tsirysndr/music-player](https://github.com/tsirysndr/music-player) - Music player with [Rockbox](https://github.com/tsirysndr/rockboxd)-powered audio playback, multiple interfaces, and streaming support [![tests](https://github.com/tsirysndr/music-player/actions/workflows/ci.yml/badge.svg)](https://github.com/tsirysndr/music-player/actions/workflows/ci.yml)
 * [tunein-cli](https://github.com/tsirysndr/tunein-cli) - Browse and listen to thousands of radio stations across the globe right from your terminal [![CI](https://github.com/tsirysndr/tunein-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/tsirysndr/tunein-cli/actions/workflows/ci.yml)
 * [WhatBPM](https://github.com/sergree/whatbpm) - A daily statically generated information resource for electronic dance music producers. Provides daily analytics on the most frequently used values for each EDM genre: tempos, keys, root notes, and so on, using publicly available data such as Beatport and Spotify.
+* [yutthaphon/NadaEQ](https://github.com/yutthaphon/NadaEQ) - System-wide and per-app real-time 24-band parametric and linear-phase FIR equalizer, ViPER psychoacoustic FX, binaural virtual 7.1 HRTF spatializer, and RNNoise AI mic denoiser for Windows, built with Tauri.
 * [ZacharyL2/KeyEcho](https://github.com/ZacharyL2/KeyEcho) - Desktop app that plays recorded mechanical keyboard sounds as you type, built with Tauri
 
 ### Blockchain
